@@ -33,7 +33,7 @@ O Birfree é a área de trabalho da Neovanguard, **pensada para o
 **Versão atual: Birfree 0.6 Beta**, ainda incompleta. A 1.0 sai quando não houver
 defeito conhecido.
 
-![Birfree com o Terminal Birfree e o Dolphin](imagens/birfree-neovanguard.jpg)
+![Birfree 0.6.7.4 com o Terminal Birfree (fastfetch do Neovanguard OS) e o Dolphin](imagens/birfree-0674.jpg)
 
 ## O que ele tem de diferente
 
@@ -66,11 +66,44 @@ pilhas de pastas e a lixeira, tudo arrastando:
 
 ![Lupa grande na dock](imagens/dock-lupa-suave.png)
 
+### A dock mostra o que os apps estão fazendo
+
+Um alto-falante no ícone do app que está tocando (um clique deixa o app
+inteiro mudo, navegadores também), uma barrinha de progresso nos downloads e
+cópias que o app avisa (Chrome, Telegram, Steam e outros) e um anel quando o
+app tem janela em outra área de trabalho:
+
+![Dock com som, progresso e janela em outra área](imagens/dock-indicadores-0674.png)
+
+### TV de tubo
+
+Minimizar, restaurar, maximizar, diálogos e a troca de área de trabalho
+tocam como uma TV de tubo, cada um com a sua variação. Menus, painéis e
+notificações também. Com Reduzir movimento, tudo vira um esvanecer curto. As
+contas das janelas rodam em Rust, dentro do compositor.
+
+![Minimizar e restaurar uma janela como uma TV de tubo](imagens/tv-de-tubo-0674.gif)
+
+### Apps que abrem na hora
+
+- **Apps favoritos abrem na hora**: os que você mais abre ficam pré-abertos
+  em segundo plano, escondidos, congelados (sem gastar CPU) e com a memória
+  comprimida no zram. Clicar na dock só mostra a janela.
+- **Fechar sem fechar**, só para os apps fixados na dock: fechar um deles
+  guarda o app congelado em segundo plano, e ele reabre na hora pela dock.
+
+### Peças próprias
+
+- **Compositor e interface separados**: `birfree-compositor` (Wayland) e
+  `birfree-shell`. Se a interface cair, os apps continuam abertos.
+- **Carteira de senhas própria, o bsecretd**, no lugar da Carteira do KDE,
+  com o mesmo cofre: as senhas salvas continuam.
+
 ### E mais
 
 | Menu de aplicativos | Central de controle |
 |---|---|
-| ![Menu](imagens/menu.jpg) | ![Central de controle](imagens/central.jpg) |
+| ![Menu](imagens/menu-0674.jpg) | ![Central de controle](imagens/central-0674.jpg) |
 | **Monitor do sistema** | **Visão geral (Meta+W)** |
 | ![Monitor do sistema](imagens/monitor.jpg) | ![Visão geral das janelas](imagens/visao-geral.jpg) |
 

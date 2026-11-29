@@ -32,7 +32,7 @@ computer. Being written in Rust (see
 **Current version: Birfree 0.6 Beta**, still incomplete. 1.0 ships when there are no
 known bugs left.
 
-![Birfree with Birfree Terminal and Dolphin](imagens/birfree-neovanguard.jpg)
+![Birfree 0.6.7.4 with Birfree Terminal (Neovanguard OS fastfetch) and Dolphin](imagens/birfree-0674.jpg)
 
 ## What makes it different
 
@@ -65,11 +65,44 @@ and the trash, all by dragging:
 
 ![Soft magnifier on the dock](imagens/dock-lupa-suave.png)
 
+### The dock shows what your apps are doing
+
+A speaker on the icon of the app that is playing (one click mutes the whole
+app, browsers included), a progress bar for downloads and copies the app
+reports (Chrome, Telegram, Steam and others), and a ring when the app has a
+window on another workspace:
+
+![Dock with sound, progress and a window on another workspace](imagens/dock-indicadores-0674.png)
+
+### Old-TV animations
+
+Minimize, restore, maximize, dialogs and workspace switching play like an old
+tube TV, each with its own variation. Menus, panels and notifications too.
+With Reduce motion, everything becomes a short fade. The window math runs in
+Rust, inside the compositor.
+
+![Minimizing and restoring a window as an old tube TV](imagens/tv-de-tubo-0674.gif)
+
+### Apps that open instantly
+
+- **Favorite apps open instantly**: the apps you open most stay pre-opened in
+  the background, hidden, frozen (no CPU) and with their memory compressed in
+  zram. Clicking the dock only shows the window.
+- **Close without closing**, only for apps pinned to the dock: closing one
+  keeps it frozen in the background and it reopens at once from the dock.
+
+### Its own pieces
+
+- **Compositor and interface kept apart**: `birfree-compositor` (Wayland) and
+  `birfree-shell`. If the interface crashes, your apps stay open.
+- **Its own password wallet, bsecretd**, in place of the KDE Wallet, with the
+  same vault: saved passwords stay.
+
 ### And more
 
 | App menu | Control center |
 |---|---|
-| ![Menu](imagens/menu.jpg) | ![Control center](imagens/central.jpg) |
+| ![Menu](imagens/menu-0674.jpg) | ![Control center](imagens/central-0674.jpg) |
 | **System monitor** | **Overview (Meta+W)** |
 | ![System monitor](imagens/monitor.jpg) | ![Window overview](imagens/visao-geral.jpg) |
 
