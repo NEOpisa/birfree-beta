@@ -33,17 +33,17 @@ O Birfree é a área de trabalho da Neovanguard, **pensada para o
 **Versão atual: Birfree 0.6 Beta**, ainda incompleta. A 1.0 sai quando não houver
 defeito conhecido.
 
-![Birfree 0.6.7.4 com o Terminal Birfree (fastfetch do Neovanguard OS) e o Dolphin](imagens/birfree-0674.jpg)
+![Birfree 0.6.7.4 com o Terminal Birfree (fastfetch do Neovanguard OS) e o Dolphin](imagens/birfree-0674-limpo.jpg)
 
 ## O que ele tem de diferente
 
 ### O tema segue o papel de parede
 
 Troque o papel de parede e a cor de destaque muda junto, tirada da imagem: a
-barra, a dock, o vidro das janelas, os ícones das pastas e os widgets. Sem
-abrir configuração nenhuma.
+barra, a dock, o vidro das janelas, os ícones das pastas, os widgets e até o
+logo do Neovanguard OS no fastfetch do terminal. Sem abrir configuração nenhuma.
 
-![A cor do sistema mudando com cada papel de parede](imagens/troca-de-tema-neovanguard.gif)
+![Trocando o papel de parede: a cor de destaque, o terminal e o fastfetch do Neovanguard OS mudam com cada um](imagens/cores-0674.gif)
 
 ![Seis papéis de parede, seis temas](imagens/temas-neovanguard.jpg)
 
@@ -73,7 +73,7 @@ inteiro mudo, navegadores também), uma barrinha de progresso nos downloads e
 cópias que o app avisa (Chrome, Telegram, Steam e outros) e um anel quando o
 app tem janela em outra área de trabalho:
 
-![Dock com som, progresso e janela em outra área](imagens/dock-indicadores-0674.png)
+![Dock com som, progresso e janela em outra área](imagens/dock-0674-limpo.png)
 
 ### TV de tubo
 
@@ -82,7 +82,7 @@ tocam como uma TV de tubo, cada um com a sua variação. Menus, painéis e
 notificações também. Com Reduzir movimento, tudo vira um esvanecer curto. As
 contas das janelas rodam em Rust, dentro do compositor.
 
-![Minimizar e restaurar uma janela como uma TV de tubo](imagens/tv-de-tubo-0674.gif)
+![Minimizar e restaurar uma janela como uma TV de tubo](imagens/tv-de-tubo-0674-limpo.gif)
 
 ### Apps que abrem na hora
 
@@ -103,7 +103,7 @@ contas das janelas rodam em Rust, dentro do compositor.
 
 | Menu de aplicativos | Central de controle |
 |---|---|
-| ![Menu](imagens/menu-0674.jpg) | ![Central de controle](imagens/central-0674.jpg) |
+| ![Menu](imagens/menu-0674-limpo.jpg) | ![Central de controle](imagens/central-0674-limpo.jpg) |
 | **Monitor do sistema** | **Visão geral (Meta+W)** |
 | ![Monitor do sistema](imagens/monitor.jpg) | ![Visão geral das janelas](imagens/visao-geral.jpg) |
 

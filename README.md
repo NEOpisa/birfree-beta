@@ -32,17 +32,17 @@ computer. Being written in Rust (see
 **Current version: Birfree 0.6 Beta**, still incomplete. 1.0 ships when there are no
 known bugs left.
 
-![Birfree 0.6.7.4 with Birfree Terminal (Neovanguard OS fastfetch) and Dolphin](imagens/birfree-0674.jpg)
+![Birfree 0.6.7.4 with Birfree Terminal (Neovanguard OS fastfetch) and Dolphin](imagens/birfree-0674-limpo.jpg)
 
 ## What makes it different
 
 ### The theme follows your wallpaper
 
 Change the wallpaper and the accent color changes with it, picked from the
-image: the bar, the dock, the window glass, folder icons and widgets. No
-settings to open.
+image: the bar, the dock, the window glass, folder icons, widgets and even
+the Neovanguard OS logo in the terminal fastfetch. No settings to open.
 
-![The system color changing with each wallpaper](imagens/troca-de-tema-neovanguard.gif)
+![Switching wallpapers: the accent color, the terminal and the Neovanguard OS fastfetch change with each one](imagens/cores-0674.gif)
 
 ![Six wallpapers, six themes](imagens/temas-neovanguard.jpg)
 
@@ -72,7 +72,7 @@ app, browsers included), a progress bar for downloads and copies the app
 reports (Chrome, Telegram, Steam and others), and a ring when the app has a
 window on another workspace:
 
-![Dock with sound, progress and a window on another workspace](imagens/dock-indicadores-0674.png)
+![Dock with sound, progress and a window on another workspace](imagens/dock-0674-limpo.png)
 
 ### Old-TV animations
 
@@ -81,7 +81,7 @@ tube TV, each with its own variation. Menus, panels and notifications too.
 With Reduce motion, everything becomes a short fade. The window math runs in
 Rust, inside the compositor.
 
-![Minimizing and restoring a window as an old tube TV](imagens/tv-de-tubo-0674.gif)
+![Minimizing and restoring a window as an old tube TV](imagens/tv-de-tubo-0674-limpo.gif)
 
 ### Apps that open instantly
 
@@ -102,7 +102,7 @@ Rust, inside the compositor.
 
 | App menu | Control center |
 |---|---|
-| ![Menu](imagens/menu-0674.jpg) | ![Control center](imagens/central-0674.jpg) |
+| ![Menu](imagens/menu-0674-limpo.jpg) | ![Control center](imagens/central-0674-limpo.jpg) |
 | **System monitor** | **Overview (Meta+W)** |
 | ![System monitor](imagens/monitor.jpg) | ![Window overview](imagens/visao-geral.jpg) |
 
