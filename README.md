@@ -2,20 +2,6 @@
 
 **English** · [Português](README.pt-BR.md)
 
-> [!CAUTION]
-> **Do not download or install Birfree from this repository.** It is here to
-> show the project, not for general use. Birfree only works on an **exact
-> system version**: KWin/Plasma **6.7.5** and Qt **6.11.2** (KDE and Qt as of
-> 2026-10-01, full list in [`VERSOES.txt`](VERSOES.txt)). Current Arch is
-> already on newer versions (Plasma 6.8, Qt 6.12), and there Birfree **does not
-> start, can break session login and leave the system without a desktop**.
->
-> To use it you would have to **lock your system** to those versions: hold KDE
-> and Qt in pacman (`IgnorePkg`/`/etc/pacman.d/birfree-congelar.conf`) and never
-> let `pacman -Syu` update them, giving up their updates, security fixes
-> included. If the lock fails or is removed, Birfree breaks on the next update.
-> If you install it anyway, it is **at your own risk** and unsupported.
-
 > [!WARNING]
 > **This is a beta.** Birfree is still in development and may have bugs,
 > including at session login. **Install at your own risk**: back up what
@@ -49,8 +35,7 @@ the Neovanguard OS logo in the terminal fastfetch. No settings to open.
 ### Birfrost glass
 
 Bar, dock, menus and windows in their own glass, with a window frame, Qt
-style and GTK theme made for Birfree. You can also use just the glass on KDE
-Plasma (`./instalar-birfree vidro`).
+style and GTK theme made for Birfree.
 
 ### Your dock, your way
 
@@ -93,7 +78,7 @@ Rust, inside the compositor.
 
 ### Its own pieces
 
-- **Compositor and interface kept apart**: `birfree-compositor` (Wayland) and
+- **Compositor and interface kept apart**: `bwin` (Wayland) and
   `birfree-shell`. If the interface crashes, your apps stay open.
 - **Its own password wallet, bsecretd**, in place of the KDE Wallet, with the
   same vault: saved passwords stay.
@@ -111,10 +96,6 @@ Wallpaper picker with Meta+Shift+click on the desktop:
 ![Wallpaper picker](imagens/papel-de-parede.jpg)
 
 ## Install
-
-> [!IMPORTANT]
-> Read the [notice at the top](#birfree-beta) first: only install on a system
-> locked to KDE 6.7.5 / Qt 6.11.2.
 
 Download the latest Release, verify it and install:
 
@@ -142,30 +123,26 @@ curl -fsSL https://github.com/NEOpisa/birfree-beta/releases/latest/download/inst
 
 It only installs what carries the Birfree signature.
 
-### Just one part (also on regular KDE Plasma)
+### Just one part
 
 The same installer ships standalone pieces, without the whole desktop:
 
 ```sh
-./instalar-birfree vidro      # Birfrost glass on Plasma: frame, style, colors, cursor and GTK
-./instalar-birfree dock       # the Birfree dock inside Plasma
-./instalar-birfree monitor    # the system monitor (Plasma widget)
 ./instalar-birfree icones     # Birfree Icons
 ./instalar-birfree terminal   # Birfree Terminal
-./instalar-birfree dock monitor   # several at once
 ./instalar-birfree lista      # what is installed and what the archive contains
 ```
 
-`./instalar-birfree remover vidro` (or `dock`, `monitor`...) removes only that
-part; the glass goes back to the look Plasma had before.
+`./instalar-birfree remover icones` (or `terminal`) removes only that part. The
+standalone glass, dock and monitor for KDE Plasma are not in this version.
 
 ## Update
 
 From **0.6 Beta (0.6.7.0)** on, through **Birup**: it tells you when a new
 version is out (at login and every 6 hours) and updates with one click.
 
-On an older version, which does not have Birup yet, the usual command (it
-brings Birup along):
+On an older version, which does not have Birup yet, or if Birup stops with
+`failed to retrieve some files`, use the terminal (it brings Birup along):
 
 ```sh
 curl -fLO https://raw.githubusercontent.com/NEOpisa/birfree-beta/main/atualizar-birfree
@@ -177,21 +154,20 @@ It also works if you have one of the old tests (1.0 test 6.x).
 
 ## What is in the archive
 
-The packages `birfree` (the desktop), `birfree-compositor` (Birfree's
-compositor), `birfree-vidro`, `birfree-dock`, `birfree-sysmon`, `birfree-icons`
-and `birfree-terminal`, Birup, the installers,
-`VERSOES.txt` (versions and the KDE/Qt stack used to build), `SHA256SUMS` and
-the sources in `fontes/Birfree-fontes.tar.gz` (GPL-3.0-or-later).
+The packages `birfree` (the desktop), `birfree-vidro`, `birfree-dock`,
+`birfree-sysmon`, `birfree-icons` and `birfree-terminal`, Birfree's own stack
+(Qt, bwin, KDE Frameworks and libraries, in `/usr/lib/birfree/pilha`), Birup,
+the installers, `VERSOES.txt` (the version of each package) and `SHA256SUMS`.
+The sources (GPL-3.0-or-later) are in the same Release, in
+`Birfree-fontes-<version>.tar.gz`.
 
-The installer checks integrity and the KWin/Qt version; if your system is on
-a different one, it updates the system once first. After that, `pacman -Syu`
-does not update KDE or Qt (`/etc/pacman.d/birfree-congelar.conf`).
+The installer checks integrity and updates the system along with Birfree
+(`pacman -Syu`). Birfree does not use Arch's KDE or Qt: the old KDE/Qt lock is
+removed and `pacman -Syu` updates everything normally.
 
 ## Requirements
 
 - Arch Linux x86_64 (or a pacman-based derivative), with sudo.
-- **Exactly KDE/Plasma 6.7.5 and Qt 6.11.2**, locked in pacman (see the
-  notice at the top). Birfree does not work on newer versions.
 - A graphics card with working Wayland (Birfree is Wayland only; X11 apps run
   through XWayland).
 - SDDM as the login screen (the installer applies the Birfree theme to it).
@@ -203,20 +179,15 @@ Birfree is its own desktop with its own packages (`birfree`, `birfree-vidro`,
 not need Plasma, and having Plasma installed does not get in its way: on the
 login screen, pick **Birfree** or **Plasma** from the session list.
 
-- **Leaving KDE one piece at a time.** Today Birfree still uses some KDE
-  pieces under the hood (KWin, System Settings, Dolphin...). Each one is
-  replaced by Birfree's own when its turn comes. Starting with 0.6.7, Birfree
-  ships its own build of the compositor, installed apart from the one Plasma
-  uses.
+- **Leaving KDE one piece at a time.** Birfree still uses pieces that came from
+  KDE (compositor, System Settings...), but as its own copies, in
+  `/usr/lib/birfree/pilha`, apart from the ones Plasma uses. Each one is
+  replaced by Birfree's own when its turn comes.
 - The Birfree look (decoration, icons, cursor, GTK theme, colors) applies only
   in the Birfree session. When you log in to Plasma it comes back with the look
   it had; whatever you change inside Plasma stays.
-- Still shared by both for now: the login screen theme (SDDM), dark mode in
-  browsers (Firefox with Dark Reader, dark Chrome/Chromium/Brave) and the
-  KDE/Qt lock on `pacman -Syu` (Plasma stays on the same KDE version Birfree
-  uses).
-- `./instalar-birfree --migrar` is different: it leaves the machine with
-  **only** Birfree and removes Plasma (`--desfazer` brings it back).
+- Still shared by both for now: the login screen theme (SDDM) and dark mode in
+  browsers (Firefox with Dark Reader, dark Chrome/Chromium/Brave).
 
 ## System monitor
 
@@ -231,9 +202,6 @@ birfree-sysmon dock sim                      # also on the dock
 birfree-sysmon mostrar barra cpu,gpu,ram     # what shows on the bar
 birfree-sysmon estilo dock aneis             # numeros | barrinhas | aneis
 ```
-
-The same widget works on Plasma: **Add widgets › System monitor (Birfree)**,
-on the desktop or in a panel.
 
 ## Customize the dock and the bar
 
@@ -255,8 +223,8 @@ Log in to Plasma and run, in the folder of the downloaded archive:
 ./instalar-birfree --remover
 ```
 
-It removes the Birfree packages (all parts), restores the Plasma look, undoes
-the KDE/Qt lock on `pacman -Syu` and the previous login screen. Your settings
+It removes the Birfree packages (all parts), restores the Plasma look
+and the previous login screen. Your settings
 in `~/.config/birfree*` stay (delete them by hand if you want).
 
 ## Built with Rust
